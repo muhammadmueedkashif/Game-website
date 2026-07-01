@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /*================ FEATURED GAMES ================*/
+
+.featured-games{
+    padding:80px 8%;
+    background:#111;
+}
+
+.featured-games h2{
+    text-align:center;
+    color:#fff;
+    font-size:40px;
+    margin-bottom:50px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.games-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:25px;
+}
+
+.game-card{
+    background:#1b1b1b;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid rgba(255,45,85,.3);
+    transition:.4s;
+}
+
+.game-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 25px rgba(255,45,85,.5);
+}
+
+.game-card h3{
+    color:#ff2d55;
+    margin-bottom:15px;
+    font-size:24px;
+}
+
+.game-card p{
+    color:#ccc;
+    line-height:1.8;
+    margin-bottom:20px;
+}
+
+.game-btn{
+    display:inline-block;
+    padding:10px 25px;
+    background:#ff2d55;
+    color:#fff;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.game-btn:hover{
+    background:#fff;
+    color:#111;
+}
+
+/*================ FOOTER ================*/
+
+.gaming-footer{
+    background:#0a0a0a;
+    padding:70px 8% 20px;
+    border-top:2px solid #ff2d55;
+}
+
+.footer-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+    gap:35px;
+}
+
+.footer-box h2{
+    color:#fff;
+    font-size:32px;
+    margin-bottom:15px;
+    font-family:'Orbitron',sans-serif;
+}
+
+.footer-box h2 span{
+    color:#ff2d55;
+}
+
+.footer-box h3{
+    color:#ff2d55;
+    margin-bottom:18px;
+    font-size:22px;
+}
+
+.footer-box p{
+    color:#bbb;
+    line-height:1.8;
+}
+
+.footer-box ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer-box ul li{
+    margin:12px 0;
+}
+
+.footer-box ul li a{
+    color:#bbb;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.footer-box ul li a:hover{
+    color:#ff2d55;
+    padding-left:8px;
+}
+
+.footer-bottom{
+    margin-top:50px;
+    padding-top:20px;
+    border-top:1px solid #333;
+    text-align:center;
+}
+
+.footer-bottom p{
+    color:#999;
+}
+
+.footer-bottom span{
+    color:#ff2d55;
+    font-weight:bold;
+}
+    </style>
+</head>
+<body>
+    <!--================ FEATURED GAMES ================-->
+
+<section class="featured-games">
+
+    <h2>Featured Games</h2>
+
+    <div class="games-container">
+
+        <div class="game-card">
+            <h3>🎮 PUBG Mobile</h3>
+            <p>
+                PUBG Mobile is one of the world's most popular battle royale games.
+                Drop onto the battlefield, collect weapons, and survive until you
+                become the last player standing.
+            </p>
+            <a href="gamming.html" class="game-btn">Read More</a>
+        </div>
+
+        <div class="game-card">
+            <h3>🎯 Valorant</h3>
+            <p>
+                Valorant is a tactical FPS game where teamwork and strategy are the
+                keys to victory. Choose unique agents and dominate every match.
+            </p>
+            <a href="gamming.html" class="game-btn">Read More</a>
+        </div>
+
+        <div class="game-card">
+            <h3>🚗 GTA V</h3>
+            <p>
+                Explore the massive open world of Los Santos, complete exciting
+                missions, race fast cars, and enjoy endless adventures.
+            </p>
+            <a href="gamming.html" class="game-btn">Read More</a>
+        </div>
+
+        <div class="game-card">
+            <h3>⛏ Minecraft</h3>
+            <p>
+                Build incredible structures, explore endless worlds, and survive
+                exciting adventures in one of the most creative games ever made.
+            </p>
+            <a href="gamming.html" class="game-btn">Read More</a>
+        </div>
+
+    </div>
+
+</section>
+
+<!--================ FOOTER ================-->
+
+<footer class="gaming-footer">
+
+    <div class="footer-container">
+
+        <!-- Logo -->
+        <div class="footer-box">
+            <h2>MK <span>Gaming</span></h2>
+
+            <p>
+                MK Gaming is your ultimate gaming destination for the latest
+                news, reviews, esports tournaments, gaming guides and tips.
+                Play smarter, compete harder and dominate every game.
+            </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-box">
+
+            <h3>Quick Links</h3>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="gamming.html">Games</a></li>
+
+                <li><a href="#">News</a></li>
+
+                <li><a href="#">Esports</a></li>
+
+                <li><a href="#">Contact</a></li>
+
+            </ul>
+
+        </div>
+
+        <!-- Popular Games -->
+        <div class="footer-box">
+
+            <h3>Popular Games</h3>
+
+            <ul>
+
+                <li>PUBG Mobile</li>
+
+                <li>Valorant</li>
+
+                <li>GTA V</li>
+
+                <li>Minecraft</li>
+
+                <li>Call of Duty</li>
+
+            </ul>
+
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-box">
+
+            <h3>Contact</h3>
+
+            <p>Email: info@mkgaming.com</p>
+
+            <p>Discord: MK Gaming Community</p>
+
+            <p>Available: 24 / 7</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 MK Gaming. All Rights Reserved |
+            Created By <span>Muhammad Mueed Kashif</span>
+        </p>
+
+    </div>
+
+</footer>
+</body>
+</html>

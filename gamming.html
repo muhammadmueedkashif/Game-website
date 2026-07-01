@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Popular Games</title>
+    <style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#111;
+    color:#fff;
+}
+
+nav{
+    background:#1b1b1b;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:20px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+.games{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.game-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.game-card{
+    background:#222;
+    padding:20px;
+    border-radius:10px;
+}
+
+.game-card button{
+    background:#ff9800;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.game-card button:hover{
+    background:#e68900;
+}
+
+footer{
+    background:#1b1b1b;
+    text-align:center;
+    padding:20px;
+    margin-top:50px;
+}
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav>
+        <h2>Gaming Hub</h2>
+        
+    </nav>
+
+    <!-- Games Section -->
+    <section class="games">
+        <h1>🔥 Popular Games</h1>
+
+        <div class="game-container">
+            <div class="game-card">
+                <h3>🎮 GTA V</h3>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎮 Minecraft</h3>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎮 PUBG</h3>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎮 Free Fire</h3>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎮 Valorant</h3>
+                <button>Play Now</button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎮 Roblox</h3>
+                <button>Play Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Gaming Hub | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
